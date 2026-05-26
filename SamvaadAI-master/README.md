@@ -90,7 +90,7 @@ Database
 ## Installation
 
 ### Clone Repository
--git clone https://github.com/divyamsingh007/SamvaadAI.git
+-git clone https://github.com/Sakshi1618/SamvaadAI.git
 -cd SamvaadAI
 
 ### Backend Setup
